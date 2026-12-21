@@ -1,0 +1,43 @@
+{
+  "weights_path": "data/01-ccc-bsz16_test01/models/best_model_10.weights.h5",
+  "batch_size": 16,
+  "root_data_dir": "../../../../Datasets",
+  "data": [
+    {
+      "dir_path": "KonIQ-10K/test",
+      "lb_path": "KonIQ-10K/test_labels.csv",
+      "cache": false,
+      "uniform": true
+    },
+    {
+      "dir_path": "LIVEitW/images",
+      "lb_path": "LIVEitW/LIVEitW_labels.csv",
+      "cache": false,
+      "uniform": false
+    },
+    {
+      "dir_path": "SPAQ/resizeBilin=384x512",
+      "lb_path": "SPAQ/SPAQ_labels.csv",
+      "cache": false,
+      "uniform": false
+    },
+    {
+      "dir_path": "LIVE2/images",
+      "lb_path": "LIVE2/LIVE2_labels.csv",
+      "cache": false,
+      "uniform": false
+    },
+    {
+      "dir_path": "TID2013/images",
+      "lb_path": "TID2013/TID2013_labels.csv",
+      "cache": false,
+      "uniform": false
+    },
+    {
+      "dir_path": "KADID-10K/images",
+      "lb_path": "KADID-10K/KADID-10K_labels.csv",
+      "cache": false,
+      "uniform": false
+    }
+  ]
+}

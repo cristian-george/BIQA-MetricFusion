@@ -1,0 +1,22 @@
+{
+  "weights_path": "data/v2_KonIQ-10K_384x512/inception_v3/bsz16-const_plateau-huber_plcc/models/best_model_56.weights.h5",
+  "batch_size": 16,
+  "test_dirs": [
+    "../../Datasets/KonIQ-10K/test",
+    "../../Datasets/LIVEitW/images",
+    "../../Datasets/SPAQ/resizeBilin=384x512",
+    "../../Datasets/FLIVE/resizeBilin=384x512",
+    "../../Datasets/LIVE2/images",
+    "../../Datasets/TID2013/images",
+    "../../Datasets/KADID-10K/images"
+  ],
+  "test_lbs": [
+    "../../Datasets/KonIQ-10K/test_labels.csv",
+    "../../Datasets/LIVEitW/LIVEitW_labels.csv",
+    "../../Datasets/SPAQ/SPAQ_labels.csv",
+    "../../Datasets/FLIVE/FLIVE_labels.csv",
+    "../../Datasets/LIVE2/LIVE2_labels.csv",
+    "../../Datasets/TID2013/TID2013_labels.csv",
+    "../../Datasets/KADID-10K/KADID-10K_labels.csv"
+  ]
+}

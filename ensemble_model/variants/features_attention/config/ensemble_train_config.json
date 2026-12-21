@@ -1,0 +1,64 @@
+{
+  "root_data_dir": "../../../../Datasets",
+  "train_data": {
+    "dir_path": "KonIQ-10K/train",
+    "lb_path": "KonIQ-10K/train_labels.csv",
+    "classical_metrics_csv": "KonIQ-10K/KonIQ-10K_train_classical_metrics.csv"
+  },
+  "val_data": {
+    "dir_path": "KonIQ-10K/val",
+    "lb_path": "KonIQ-10K/val_labels.csv",
+    "cache": true,
+    "classical_metrics_csv": "KonIQ-10K/KonIQ-10K_val_classical_metrics.csv"
+  },
+  "augment": {
+    "flip_left_right": true,
+    "rotation": false
+  },
+  "batch_size": 16,
+  "epoch_size": 30,
+  "continue_train": {
+    "from_weights": "",
+    "from_epoch": 0
+  },
+  "lr": {
+    "name": "constant",
+    "value": 1e-04
+  },
+  "loss": "ccc",
+  "metrics": [
+    "plcc",
+    "rmse"
+  ],
+  "callbacks": {
+    "tensorboard": {
+      "log_dir": "data/01-ccc-bsz16_test03/logs/",
+      "histogram_freq": 1
+    },
+    "model_checkpoint": {
+      "ckpt_dir": "data/01-ccc-bsz16_test03/models/",
+      "ckpts": [
+        {
+          "monitor": "val_plcc",
+          "mode": "max",
+          "save_best_only": true,
+          "save_weights_only": true,
+          "early_stopping": {
+            "patience": 6,
+            "min_delta": 5e-04,
+            "restore_best_weights": true
+          }
+        }
+      ]
+    },
+    "reduce_lr_on_plateau": {
+      "monitor": "val_plcc",
+      "mode": "max",
+      "factor": 0.8,
+      "patience": 2,
+      "min_delta": 5e-04,
+      "cooldown": 1,
+      "min_lr": 5e-05
+    }
+  }
+}

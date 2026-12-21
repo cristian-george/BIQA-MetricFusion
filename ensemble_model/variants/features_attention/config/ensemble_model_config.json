@@ -1,0 +1,44 @@
+{
+  "pretrained_models": [
+    {
+      "name": "efficientnet_v2_s",
+      "config_path": "../../pretrained_cnn_data/efficientnet_v2_s_KonIQ-10K_384x512_bsz16_CCC/model_config.json",
+      "weights_path": "../../pretrained_cnn_data/efficientnet_v2_s_KonIQ-10K_384x512_bsz16_CCC/model.weights.h5"
+    },
+    {
+      "name": "inception_v3",
+      "config_path": "../../pretrained_cnn_data/inception_v3_KonIQ-10K_384x512_bsz16_CCC/model_config.json",
+      "weights_path": "../../pretrained_cnn_data/inception_v3_KonIQ-10K_384x512_bsz16_CCC/model.weights.h5"
+    }
+  ],
+  "classical_algorithms": [
+    "blur_effect",
+    "noise",
+    "contrast",
+    "colorfulness",
+    "gmlog_energy",
+    "clipiqa",
+    "niqe"
+  ],
+  "input_shape": [
+    384,
+    512,
+    3
+  ],
+  "attention_config": {
+    "d_model": 128,
+    "num_heads": 4,
+    "dropout": 0.1
+  },
+  "mlp_config": {
+    "dense_layers": [
+      256,
+      64
+    ],
+    "dropout_rates": [
+      0.2,
+      0.1
+    ],
+    "output_units": 1
+  }
+}

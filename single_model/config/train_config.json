@@ -1,0 +1,52 @@
+{
+  "root_directory": "../../Datasets/KonIQ-10K/",
+  "train_directory": "train",
+  "val_directory": "val",
+  "train_lb": "train_labels.csv",
+  "val_lb": "val_labels.csv",
+  "uniform_image_size": true,
+  "augment": true,
+  "batch_size": 16,
+  "epoch_size": 60,
+  "continue_train": {
+    "from_epoch": 30,
+    "from_weights": "data/v2_KonIQ-10K_384x512/inception_v3/bsz16-const_plateau-huber_plcc/models/best_model_18.weights.h5"
+  },
+  "lr": {
+    "name": "constant",
+    "value": 1e-05
+  },
+  "loss": "huber_plcc",
+  "use_sample_weights": false,
+  "callbacks": {
+    "tensorboard": {
+      "log_dir": "data/v2_KonIQ-10K_384x512/inception_v3/bsz16-const_plateau-huber_plcc/logs/",
+      "histogram_freq": 1
+    },
+    "model_checkpoint": {
+      "ckpt_dir": "data/v2_KonIQ-10K_384x512/inception_v3/bsz16-const_plateau-huber_plcc/models/",
+      "ckpts": [
+        {
+          "monitor": "val_plcc",
+          "mode": "max",
+          "save_best_only": true,
+          "save_weights_only": true,
+          "early_stopping": {
+            "patience": 10,
+            "min_delta": 5e-04,
+            "restore_best_weights": true
+          }
+        }
+      ]
+    },
+    "reduce_lr_on_plateau": {
+      "monitor": "val_plcc",
+      "mode": "max",
+      "factor": 0.8,
+      "patience": 4,
+      "min_delta": 5e-04,
+      "cooldown": 1,
+      "min_lr": 5e-06
+    }
+  }
+}

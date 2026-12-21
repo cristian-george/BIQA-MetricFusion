@@ -1,0 +1,13 @@
+keras~=3.14.0
+tensorflow~=2.20.0
+numpy~=2.4.4
+scipy~=1.17.1
+opencv-python~=4.13.0.92
+PyWavelets~=1.9.0
+torch~=2.9.0
+pyiqa~=0.1.14.1
+pandas~=3.0.2
+tqdm~=4.67.3
+scikit-image~=0.25.2
+matplotlib~=3.10.8
+scikit-learn~=1.8.0

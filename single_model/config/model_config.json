@@ -1,0 +1,22 @@
+{
+  "net_name": "inception_v3",
+  "input_shape": [
+    384,
+    512,
+    3
+  ],
+  "freeze_backbone": false,
+  "freeze_head_norm": false,
+  "pooling": "global_avg",
+  "dense": [
+    2048,
+    1024,
+    256,
+    1
+  ],
+  "dropout": [
+    0.25,
+    0.25,
+    0.5
+  ]
+}
