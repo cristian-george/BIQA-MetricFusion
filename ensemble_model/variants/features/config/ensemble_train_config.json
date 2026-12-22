@@ -32,11 +32,11 @@
   ],
   "callbacks": {
     "tensorboard": {
-      "log_dir": "data/01-ccc-bsz16_test02/logs/",
+      "log_dir": "data/01-ccc-bsz16/logs/",
       "histogram_freq": 1
     },
     "model_checkpoint": {
-      "ckpt_dir": "data/01-ccc-bsz16_test02/models/",
+      "ckpt_dir": "data/01-ccc-bsz16/",
       "ckpts": [
         {
           "monitor": "val_plcc",

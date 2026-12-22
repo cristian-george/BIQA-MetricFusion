@@ -1,5 +1,5 @@
 {
-  "weights_path": "data/01-ccc-bsz16_test01/models/best_model_10.weights.h5",
+  "weights_path": "data/features/best_model.weights.h5",
   "batch_size": 16,
   "root_data_dir": "../../../../Datasets",
   "data": [

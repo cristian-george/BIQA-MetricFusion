@@ -1,5 +1,5 @@
 {
-  "weights_path": "data/v2_KonIQ-10K_384x512/inception_v3/bsz16-const_plateau-huber_plcc/models/best_model_56.weights.h5",
+  "weights_path": "data/inception_v3_KonIQ-10K_384x512_bsz16_huber-plcc/best_model2.weights.h5",
   "batch_size": 16,
   "test_dirs": [
     "../../Datasets/KonIQ-10K/test",

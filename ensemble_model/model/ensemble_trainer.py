@@ -151,9 +151,9 @@ class EnsembleTrainer:
         """
         Extract the features to adapt the Normalization layer on.
 
-        For input_normalizer variants (residual, features) this runs each CNN
-        over the train set and returns CNN outputs (+ classical metrics); for
-        classical_normalizer variants (features_attention) it returns the
+        For the input_normalizer variant (features) this runs each CNN
+        over the train set and returns CNN outputs (+ classical metrics); for the
+        classical_normalizer variant (features_attention) it returns the
         classical metrics only. Returns ``(features (N, dim), labels (N,))``.
         """
         # Determine whether we need CNN outputs or just classical metrics

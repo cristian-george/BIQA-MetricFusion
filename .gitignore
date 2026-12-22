@@ -205,3 +205,26 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# ---------------------------------------------------------------------
+# Project-specific
+# ---------------------------------------------------------------------
+
+# IDE settings
+.idea/
+
+# Pre-trained weights, checkpoints, training logs, normalization caches and
+# evaluation outputs (the weights are distributed separately, see README.md)
+single_model/data/*
+!single_model/data/.gitkeep
+ensemble_model/pretrained_cnn_data/*
+!ensemble_model/pretrained_cnn_data/.gitkeep
+ensemble_model/variants/*/data/*
+!ensemble_model/variants/*/data/.gitkeep
+*.h5
+
+# Downloaded weight archives and their extracted folders
+/single_model_data/
+/single_model_data.zip
+/ensemble_model_data/
+/ensemble_model_data.zip

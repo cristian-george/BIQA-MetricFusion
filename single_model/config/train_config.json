@@ -10,7 +10,7 @@
   "epoch_size": 60,
   "continue_train": {
     "from_epoch": 30,
-    "from_weights": "data/v2_KonIQ-10K_384x512/inception_v3/bsz16-const_plateau-huber_plcc/models/best_model_18.weights.h5"
+    "from_weights": "data/inception_v3_KonIQ-10K_384x512_bsz16_huber-plcc/best_model1.weights.h5"
   },
   "lr": {
     "name": "constant",
@@ -20,11 +20,11 @@
   "use_sample_weights": false,
   "callbacks": {
     "tensorboard": {
-      "log_dir": "data/v2_KonIQ-10K_384x512/inception_v3/bsz16-const_plateau-huber_plcc/logs/",
+      "log_dir": "data/inception_v3_KonIQ-10K_384x512_bsz16_huber-plcc/logs/",
       "histogram_freq": 1
     },
     "model_checkpoint": {
-      "ckpt_dir": "data/v2_KonIQ-10K_384x512/inception_v3/bsz16-const_plateau-huber_plcc/models/",
+      "ckpt_dir": "data/inception_v3_KonIQ-10K_384x512_bsz16_huber-plcc/",
       "ckpts": [
         {
           "monitor": "val_plcc",

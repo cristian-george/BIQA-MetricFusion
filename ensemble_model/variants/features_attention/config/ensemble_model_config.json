@@ -2,13 +2,13 @@
   "pretrained_models": [
     {
       "name": "efficientnet_v2_s",
-      "config_path": "../../pretrained_cnn_data/efficientnet_v2_s_KonIQ-10K_384x512_bsz16_CCC/model_config.json",
-      "weights_path": "../../pretrained_cnn_data/efficientnet_v2_s_KonIQ-10K_384x512_bsz16_CCC/model.weights.h5"
+      "config_path": "../../pretrained_cnn_data/efficientnet_v2_s_KonIQ-10K_384x512_bsz16_ccc/model_config.json",
+      "weights_path": "../../pretrained_cnn_data/efficientnet_v2_s_KonIQ-10K_384x512_bsz16_ccc/model.weights.h5"
     },
     {
       "name": "inception_v3",
-      "config_path": "../../pretrained_cnn_data/inception_v3_KonIQ-10K_384x512_bsz16_CCC/model_config.json",
-      "weights_path": "../../pretrained_cnn_data/inception_v3_KonIQ-10K_384x512_bsz16_CCC/model.weights.h5"
+      "config_path": "../../pretrained_cnn_data/inception_v3_KonIQ-10K_384x512_bsz16_ccc/model_config.json",
+      "weights_path": "../../pretrained_cnn_data/inception_v3_KonIQ-10K_384x512_bsz16_ccc/model.weights.h5"
     }
   ],
   "classical_algorithms": [
