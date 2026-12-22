@@ -60,7 +60,7 @@ pip install -r ensemble_model/requirements.txt   # Stage 2
 <br>
 
 ## Pre-trained weights
-The weights of the models trained in this work are available [here](LINK-TO-WEIGHTS):
+The weights of the models trained in this work are available on Zenodo ([10.5281/zenodo.25528708](https://doi.org/10.5281/zenodo.25528708)):
 - `single_model_data.zip`: the Stage 1 backbones;
 - `ensemble_model_data.zip`: the Stage 2 fusion models and the frozen backbones they use.
 
